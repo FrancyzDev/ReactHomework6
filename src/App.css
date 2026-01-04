@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+.content {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    background: #1b1b1b;
+}
+
+.ingredients_content {
+    padding: 3rem;
+    display: flex;
+    gap: 3rem;
+    background: #1b1b1b;
+}
